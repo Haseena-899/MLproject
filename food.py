@@ -1,6 +1,3 @@
-from google.colab import files
-uploaded = files.upload()
-
 # 📊 Imports
 import pandas as pd
 import numpy as np
